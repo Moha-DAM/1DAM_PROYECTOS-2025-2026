@@ -1,0 +1,18 @@
+PLAYLIST
+-------------------
+Titulo: mi canciones
+Fecha: 2026-05-19
+
+PLAYLIST
+-------------------
+Titulo: mi podcasts
+Fecha: 2026-05-19
+
+CANCION
+-------------------
+Id: 60
+Titulo: Oreka
+Artista: Berri Txarrak
+Reproducciones: 43
+Duracion: 3:30
+

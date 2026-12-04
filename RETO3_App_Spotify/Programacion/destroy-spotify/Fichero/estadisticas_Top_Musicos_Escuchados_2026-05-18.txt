@@ -1,0 +1,12 @@
+Estadistica: Top Musicos Escuchados   |   Fecha: 2026-05-18
++----------+---------------+-------------+----------------+
+| Posicion | Musico        | Genero      | Reproducciones |
++----------+---------------+-------------+----------------+
+| 1        | Bizarrap      | Electrónica | 68             |
+| 2        | Berri Txarrak | Rock        | 67             |
+| 3        | Aitana        | Pop         | 66             |
+| 4        | Billie Eilish | Alternative | 61             |
+| 5        | Dua Lipa      | Pop         | 58             |
+| 6        | C. Tangana    | Urbano      | 53             |
+| 7        | Duki          | Trap        | 51             |
++----------+---------------+-------------+----------------+

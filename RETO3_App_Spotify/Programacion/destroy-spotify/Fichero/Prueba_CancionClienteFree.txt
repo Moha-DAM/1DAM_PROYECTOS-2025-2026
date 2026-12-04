@@ -1,0 +1,7 @@
+CANCION
+-------------------
+Titulo: Prueba_CancionClienteFree
+Album: Album_prueba
+Artista: Prueba_Musico
+Reproducciones: 9
+Duracion: 0:30

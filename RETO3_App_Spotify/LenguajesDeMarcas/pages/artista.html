@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artista - Universo Musical</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <div class="contenedor-principal">
+
+    <!-- Header -->
+    <header class="cabecera">
+      <div class="area-logo">
+        <img class="logo-header" src="../Multi/images/spotify-icon.png" width="48" height="48" alt="Spotify Icon">
+        <h1>Universo Musical</h1>
+      </div>
+
+      <a class="boton-salir" href="login.html">Salir</a>
+    </header>
+
+    <!-- Navegacion -->
+    <nav class="navegacion">
+      <a class="enlace-nav" href="../data/xml/datos.xml">Catálogo</a>
+      <a class="enlace-nav activo" href="../data/xml/datos.xml#artistas">Artistas</a>
+      <a class="enlace-nav" href="../data/xml/datos.xml#albumes">Álbumes</a>
+      <a class="enlace-nav" href="../data/xml/datos.xml#canciones">Canciones</a>
+      <a class="enlace-nav" href="../data/xml/datos.xml#podcasters">Podcasts</a>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="contenido-principal">
+
+      <!-- Informacion del artista -->
+      <div class="pagina-album">
+
+        <div class="hero-album">
+          <img id="imagen-artista" src="../Multi/images/spotify-icon.png" alt="Imagen del artista">
+
+          <div>
+            <p class="tipo-album">Artista</p>
+            <p class="titulo-album" id="nombre-artista">Cargando artista...</p>
+            <p class="meta-album" id="info-artista"></p>
+          </div>
+        </div>
+
+        <!-- Albumes del artista -->
+        <section class="seccion-detalle-artista">
+          <h2 class="subtitulo-seccion">Álbumes</h2>
+
+          <div class="fila-horizontal" id="lista-albumes">
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pie-pagina">
+      <p>© 2026 Universo Musical - Intranet Corporativa</p>
+    </footer>
+
+  </div>
+
+  <script src="../js/artistas.js"></script>
+</body>
+</html>

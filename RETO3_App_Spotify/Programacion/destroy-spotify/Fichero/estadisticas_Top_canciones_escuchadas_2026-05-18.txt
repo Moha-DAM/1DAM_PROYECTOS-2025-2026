@@ -1,0 +1,19 @@
+Estadistica: Top canciones escuchadas   |   Fecha: 2026-05-18
++----------+---------------+-------------------------+----------------+
+| Posicion | Musico        | Cancion                 | Reproducciones |
++----------+---------------+-------------------------+----------------+
+| 1        | Berri Txarrak | Oreka                   | 38             |
+| 2        | Bizarrap      | Session 52              | 36             |
+| 3        | Aitana        | Teléfono                | 34             |
+| 4        | Billie Eilish | Lunch                   | 33             |
+| 5        | Dua Lipa      | Levitating              | 32             |
+| 6        | Bizarrap      | Session 53              | 32             |
+| 7        | Aitana        | Vas a Quedarte          | 32             |
+| 8        | Berri Txarrak | Jaio Musika Hil         | 29             |
+| 9        | Billie Eilish | Birds of a Feather      | 28             |
+| 10       | C. Tangana    | Demasiadas Mujeres      | 27             |
+| 11       | Duki          | Malbec                  | 26             |
+| 12       | Dua Lipa      | Physical                | 26             |
+| 13       | C. Tangana    | Tú Me Dejaste De Querer | 26             |
+| 14       | Duki          | Cascada                 | 25             |
++----------+---------------+-------------------------+----------------+

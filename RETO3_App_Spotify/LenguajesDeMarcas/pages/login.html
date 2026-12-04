@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Universo Musical</title>
+   <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <!-- Header -->
+        <header class="cabecera">
+            <div class="area-logo">
+               <img class="logo-header logo-margen" src="../Multi/images/spotify-icon.png" width="48" height="48" alt="Spotify Icon">
+                <h1>Universo Musical</h1>
+            </div>
+            <div class="area-usuario">
+                <span>Intranet Corporativa</span>
+            </div>
+        </header>
+        <!-- Login -->
+        <main  class="contenedor-login">
+            <div class="tarjeta-login">
+                <img class="logo-login" src="../Multi/images/spotify-icon.png" width="48" height="48" alt="Spotify Icon">
+                <h2>Iniciar Sesión</h2>
+                <p>Accede a tu aplicación de música</p>
+
+                <form id="formulario-login" onsubmit="return false;">
+                    <div class="campo">
+                        <label for="campo-usuario">Usuario</label>
+                        <input type="text" id="campo-usuario" placeholder="Introduce tu usuario" autocomplete="username" required>
+                    </div>
+                    <div class="campo">
+                        <label for="campo-contrasena">Contraseña</label>
+                        <input type="password" id="campo-contrasena" placeholder="Introduce tu contraseña" autocomplete="current-password" required>
+                    </div>
+                    <button type="button" class="boton-login" onclick="iniciarSesion()">Entrar</button>
+                    <div class="mensaje-error" id="mensaje-error"></div>
+                </form>
+
+                <div class="texto-informativo">
+                  A_koldo / koldo123 — E_Hajar / hajar123 — C_Mohammed / mohammed123
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="pie-pagina">
+            <span>© 2026 Universo Musical - Intranet Corporativa</span>
+        </footer>
+    </div>
+<script src="../js/scriptLogin.js"></script>
+   
+</body>
+</html>

@@ -1,0 +1,7 @@
+CANCION
+-------------------
+Titulo: Teléfono
+Album: Alpha
+Artista: Aitana
+Reproducciones: 9
+Duracion: 3:00

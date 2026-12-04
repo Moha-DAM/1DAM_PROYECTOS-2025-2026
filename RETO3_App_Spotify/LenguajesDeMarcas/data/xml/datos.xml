@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../xsl/presentacion.xslt"?>
+<plataforma_musica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../xsd/validacion.xsd">
+
+    <!-- ================= SECCION MuSICOS ================= -->
+    <artistas>
+
+        <artista id="4">
+            <nombre>Aitana</nombre>
+            <imagen>img/aitana.jpg</imagen>
+            <genero>Pop</genero>
+            <descripcion>Cantante española</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="8">
+                    <titulo>Alpha</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Aitana</descripcion>
+                    <anio_publicacion>2019</anio_publicacion>
+                    <imagen_portada>img/aitana/aitana_alpha.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="24">
+                            <titulo>Teléfono</titulo>
+                            <duracion>180</duracion>
+                            <imagen>img/telefono.jpg</imagen>
+                             <audio>audios/canciones/aitana/telefono.mp3</audio>
+                            <reproducciones>3450000</reproducciones>
+                        </cancion>
+                        <cancion id="25">
+                            <titulo>Vas a Quedarte</titulo>
+                            <duracion>210</duracion>
+                            <imagen>img/vas.jpg</imagen>
+                            <audio>audios/canciones/aitana/vas a quedarte.mp3</audio>
+                            <reproducciones>2890000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="33">
+                    <titulo>CUARTO AZUL</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Aitana</descripcion>
+                    <anio_publicacion>2025</anio_publicacion>
+                    <imagen_portada>img/aitana/cuatroAzul.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="86">
+                            <titulo>CUARTO AZUL</titulo>
+                            <duracion>190</duracion>
+                            <imagen>img/cancion-aitana-1.jpg</imagen>
+                            <audio>audios/canciones/aitana/cuatro azul.mp3</audio>
+                            <reproducciones>1200000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="34">
+                    <titulo>La Última</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Banda sonora original de Aitana</descripcion>
+                    <anio_publicacion>2022</anio_publicacion>
+                    <imagen_portada>img/aitana/ultima.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="87">
+                            <titulo>La Última</titulo>
+                            <duracion>210</duracion>
+                            <imagen>img/cancion-aitana-2.jpg</imagen>
+                            <audio>audios/canciones/aitana/la ultima.mp3</audio>
+                            <reproducciones>980000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="35">
+                    <titulo>11 RAZONES</titulo>
+                    <genero>Pop Rock</genero>
+                    <descripcion>Álbum de Aitana</descripcion>
+                    <anio_publicacion>2020</anio_publicacion>
+                    <imagen_portada>img/aitana/razones.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="88">
+                            <titulo>11 Razones</titulo>
+                            <duracion>185</duracion>
+                            <imagen>img/cancion-aitana-3.jpg</imagen>
+                               <audio>audios/canciones/aitana/11 razones.mp3</audio>
+                            <reproducciones>1500000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="36">
+                    <titulo>Spoiler</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Aitana</descripcion>
+                    <anio_publicacion>2019</anio_publicacion>
+                    <imagen_portada>img/aitana/spoiler.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="89">
+                            <titulo>Me Quedo</titulo>
+                            <duracion>200</duracion>
+                            <imagen>img/cancion-aitana-4.jpg</imagen>
+                            <audio>audios/canciones/aitana/me quedo.mp3</audio>
+                            <reproducciones>1750000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="5">
+            <nombre>C. Tangana</nombre>
+            <imagen>img/tangana.jpg</imagen>
+            <genero>Urbano</genero>
+            <descripcion>Rapero español</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="25">
+                    <titulo>El Madrileño</titulo>
+                    <genero>Alternativo</genero>
+                    <descripcion>Álbum de C. Tangana</descripcion>
+                    <anio_publicacion>2021</anio_publicacion>
+                    <imagen_portada>img/tangana_madrileno.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="70">
+                            <titulo>Tú Me Dejaste De Querer</titulo>
+                            <duracion>198</duracion>
+                            <imagen>img/tangana_tu.jpg</imagen>
+                            <reproducciones>12500000</reproducciones>
+                        </cancion>
+                        <cancion id="71">
+                            <titulo>Demasiadas Mujeres</titulo>
+                            <duracion>175</duracion>
+                            <imagen>img/tangana_mujeres.jpg</imagen>
+                            <reproducciones>8900000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="6">
+            <nombre>Dua Lipa</nombre>
+            <imagen>img/dualipa.jpg</imagen>
+            <genero>Pop</genero>
+            <descripcion>Cantante británica</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="70">
+                    <titulo>Future Nostalgia</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Dua Lipa</descripcion>
+                    <anio_publicacion>2020</anio_publicacion>
+                    <imagen_portada>img/Dua Lipa/future.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="130">
+                            <titulo>Levitating</titulo>
+                            <duracion>203</duracion>
+                            <imagen>img/levitating.jpg</imagen>
+                            <audio>audios/canciones/dualipa/Dua Lipa - Levitating (Lyrics) - MusiCat.mp3</audio>
+                            <reproducciones>18700000</reproducciones>
+                        </cancion>
+                        <cancion id="131">
+                            <titulo>Physical</titulo>
+                            <duracion>193</duracion>
+                            <imagen>img/physical.jpg</imagen>
+                            <audio>audios/canciones/dualipa/Dua Lipa - Physical (Lyrics) - TrendingTracks.mp3</audio>
+                            <reproducciones>12300000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="71">
+                    <titulo>Radical Optimism</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Dua Lipa</descripcion>
+                    <anio_publicacion>2024</anio_publicacion>
+                    <imagen_portada>img/Dua Lipa/radical.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="132">
+                            <titulo>Training Season</titulo>
+                            <duracion>209</duracion>
+                            <imagen>img/training.jpg</imagen>
+                            <audio>audios/canciones/dualipa/Dua Lipa - Training Season - LatinHype.mp3</audio>
+                            <reproducciones>6000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="7">
+            <nombre>Billie Eilish</nombre>
+            <imagen>img/billie.jpg</imagen>
+            <genero>Alternative</genero>
+            <descripcion>Cantante estadounidense</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="50">
+                    <titulo>Happier Than Ever</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Billie Eilish</descripcion>
+                    <anio_publicacion>2021</anio_publicacion>
+                    <imagen_portada>img/billie/happier.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="110">
+                            <titulo>Happier Than Ever</titulo>
+                            <duracion>298</duracion>
+                            <imagen>img/happier-song.jpg</imagen>
+                            <audio>audios/canciones/billie/Billie Eilish - Happier Than Ever - Pizza Music.mp3</audio>
+                            <reproducciones>5000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="51">
+                    <titulo>Hit Me Hard and Soft</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Billie Eilish</descripcion>
+                    <anio_publicacion>2024</anio_publicacion>
+                    <imagen_portada>img/billie/hit.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="111">
+                            <titulo>Lunch</titulo>
+                            <duracion>180</duracion>
+                            <imagen>img/lunch.jpg</imagen>
+                            <audio>audios/canciones/billie/Billie Eilish - LUNCH (Official Music Video) - BillieEilishVEVO.mp3</audio>
+                            <reproducciones>9500000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="52">
+                    <titulo>Guitar Songs</titulo>
+                    <genero>Alternative</genero>
+                    <descripcion>EP de Billie Eilish</descripcion>
+                    <anio_publicacion>2022</anio_publicacion>
+                    <imagen_portada>img/billie/guitar.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="112">
+                            <titulo>TV</titulo>
+                            <duracion>221</duracion>
+                            <imagen>img/tv.jpg</imagen>
+                            <audio>audios/canciones/billie/Billie Eilish - TV (Lyrics) - Dan Music.mp3</audio>
+                            <reproducciones>2500000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="53">
+                    <titulo>dont smile at me</titulo>
+                    <genero>Alternative</genero>
+                    <descripcion>EP de Billie Eilish</descripcion>
+                    <anio_publicacion>2017</anio_publicacion>
+                    <imagen_portada>img/billie/smile.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="113">
+                            <titulo>Ocean Eyes</titulo>
+                            <duracion>200</duracion>
+                            <imagen>img/ocean.jpg</imagen>
+                            <reproducciones>4000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="54">
+                    <titulo>When We All Fall Asleep</titulo>
+                    <genero>Alternative</genero>
+                    <descripcion>Álbum de Billie Eilish</descripcion>
+                    <anio_publicacion>2019</anio_publicacion>
+                    <imagen_portada>img/billie/when.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="114">
+                            <titulo>Bad Guy</titulo>
+                            <duracion>194</duracion>
+                            <imagen>img/badguy.jpg</imagen>
+                            <reproducciones>9000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="11">
+            <nombre>Berri Txarrak</nombre>
+            <imagen>img/berri.jpg</imagen>
+            <genero>Rock</genero>
+            <descripcion>Grupo vasco de rock</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>GRUPO</tipo_musico>
+            <albumes>
+                <album id="18">
+                    <titulo>Jaio.Musika.Hil</titulo>
+                    <genero>Rock</genero>
+                    <descripcion>Álbum de Berri Txarrak</descripcion>
+                    <anio_publicacion>2005</anio_publicacion>
+                    <imagen_portada>img/Berri Txarrak/berri.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="60">
+                            <titulo>Oreka</titulo>
+                            <duracion>210</duracion>
+                            <imagen>img/berri_oreka.jpg</imagen>
+                            <audio>audios/canciones/berri/Oreka (Berri txarrak) - Gabi de la Maza.mp3</audio>
+                            <reproducciones>450000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="55">
+                    <titulo>Payola</titulo>
+                    <genero>Rock</genero>
+                    <descripcion>Álbum de Berri Txarrak</descripcion>
+                    <anio_publicacion>2009</anio_publicacion>
+                    <imagen_portada>img/Berri Txarrak/payola.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="115">
+                            <titulo>Payola</titulo>
+                            <duracion>230</duracion>
+                            <imagen>img/payola-song.jpg</imagen>
+                            <reproducciones>520000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="22">
+            <nombre>Bizarrap</nombre>
+            <imagen>img/bizarrap.jpg</imagen>
+            <genero>Electrónica</genero>
+            <descripcion>Productor argentino</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="20">
+                    <titulo>BZRP Music Sessions</titulo>
+                    <genero>Urbano</genero>
+                    <descripcion>Álbum de Bizarrap</descripcion>
+                    <anio_publicacion>2023</anio_publicacion>
+                    <imagen_portada>img/Bizarrap/pack.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="64">
+                            <titulo>Session 52</titulo>
+                            <duracion>200</duracion>
+                            <imagen>img/bizarrap_52.jpg</imagen>
+                            <reproducciones>15600000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="56">
+                    <titulo>BZRP Sessions En Vivo</titulo>
+                    <genero>Urbano</genero>
+                    <descripcion>Álbum en vivo de Bizarrap</descripcion>
+                    <anio_publicacion>2024</anio_publicacion>
+                    <imagen_portada>img/Bizarrap/vivo.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="116">
+                            <titulo>Session En Vivo</titulo>
+                            <duracion>215</duracion>
+                            <imagen>img/session-vivo.jpg</imagen>
+                            <reproducciones>14200000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="23">
+            <nombre>Duki</nombre>
+            <imagen>img/dukirapper.jpg</imagen>
+            <genero>Trap</genero>
+            <descripcion>Cantante argentino de trap</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="80">
+                    <titulo>Desde el Fin del Mundo</titulo>
+                    <genero>Trap</genero>
+                    <descripcion>Álbum de Duki</descripcion>
+                    <anio_publicacion>2021</anio_publicacion>
+                    <imagen_portada>img/Duki/desde.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="140">
+                            <titulo>Malbec</titulo>
+                            <duracion>190</duracion>
+                            <imagen>img/malbec.jpg</imagen>
+                            <audio>audios/canciones/Biz/DUKI - Malbec (prod. Bizarrap, Yesan, Asan) - Duki.mp3</audio>
+                            <reproducciones>7200000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="81">
+                    <titulo>Súper Sangre Joven</titulo>
+                    <genero>Trap</genero>
+                    <descripcion>Álbum de Duki</descripcion>
+                    <anio_publicacion>2019</anio_publicacion>
+                    <imagen_portada>img/Duki/joven.png</imagen_portada>
+                    <canciones>
+                        <cancion id="141">
+                            <titulo>Goteo</titulo>
+                            <duracion>164</duracion>
+                            <imagen>img/goteo.jpg</imagen>
+                            <reproducciones>8000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="24">
+            <nombre>Bad Bunny</nombre>
+            <imagen>img/badbunny.jpg</imagen>
+            <genero>Reggaeton</genero>
+            <descripcion>Cantante puertorriqueño</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="40">
+                    <titulo>Nadie Sabe Lo Que Va A Pasar Mañana</titulo>
+                    <genero>Urbano</genero>
+                    <descripcion>Álbum de Bad Bunny</descripcion>
+                    <anio_publicacion>2023</anio_publicacion>
+                    <imagen_portada>img/Bad Bunny/nadie.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="100">
+                            <titulo>Monaco</titulo>
+                            <duracion>268</duracion>
+                            <imagen>img/monaco.jpg</imagen>
+                            <reproducciones>3500000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="41">
+                    <titulo>Un Verano Sin Ti</titulo>
+                    <genero>Reggaeton</genero>
+                    <descripcion>Álbum de Bad Bunny</descripcion>
+                    <anio_publicacion>2022</anio_publicacion>
+                    <imagen_portada>img/Bad Bunny/sinTi.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="101">
+                            <titulo>Me Porto Bonito</titulo>
+                            <duracion>178</duracion>
+                            <imagen>img/meporto.jpg</imagen>
+                            <reproducciones>4500000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="25">
+            <nombre>Coldplay</nombre>
+            <imagen>img/coldplay.jpg</imagen>
+            <genero>Pop Rock</genero>
+            <descripcion>Banda británica de pop rock</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>GRUPO</tipo_musico>
+            <albumes>
+                <album id="60">
+                    <titulo>Parachutes</titulo>
+                    <genero>Pop Rock</genero>
+                    <descripcion>Álbum de Coldplay</descripcion>
+                    <anio_publicacion>2000</anio_publicacion>
+                    <imagen_portada>img/Coldplay/parachutes.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="120">
+                            <titulo>Yellow</titulo>
+                            <duracion>266</duracion>
+                            <imagen>img/yellow.jpg</imagen>
+                            <reproducciones>7000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="61">
+                    <titulo>A Rush of Blood to the Head</titulo>
+                    <genero>Rock</genero>
+                    <descripcion>Álbum de Coldplay</descripcion>
+                    <anio_publicacion>2002</anio_publicacion>
+                    <imagen_portada>img/Coldplay/rush.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="121">
+                            <titulo>The Scientist</titulo>
+                            <duracion>309</duracion>
+                            <imagen>img/scientist.jpg</imagen>
+                            <reproducciones>6500000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+        <artista id="26">
+            <nombre>Ed Sheeran</nombre>
+            <imagen>img/ed.jpg</imagen>
+            <genero>Pop</genero>
+            <descripcion>Cantautor británico</descripcion>
+            <tipo>MUSICO</tipo>
+            <tipo_musico>SOLISTA</tipo_musico>
+            <albumes>
+                <album id="90">
+                    <titulo>Divide</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Ed Sheeran</descripcion>
+                    <anio_publicacion>2017</anio_publicacion>
+                    <imagen_portada>img/Ed/divide.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="150">
+                            <titulo>Shape of You</titulo>
+                            <duracion>233</duracion>
+                            <imagen>img/shape.jpg</imagen>
+                            <reproducciones>22000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+                <album id="91">
+                    <titulo>Multiply</titulo>
+                    <genero>Pop</genero>
+                    <descripcion>Álbum de Ed Sheeran</descripcion>
+                    <anio_publicacion>2014</anio_publicacion>
+                    <imagen_portada>img/Ed/multi.jpg</imagen_portada>
+                    <canciones>
+                        <cancion id="151">
+                            <titulo>Thinking Out Loud</titulo>
+                            <duracion>281</duracion>
+                            <imagen>img/thinking.jpg</imagen>
+                            <reproducciones>18000000</reproducciones>
+                        </cancion>
+                    </canciones>
+                </album>
+            </albumes>
+        </artista>
+
+    </artistas>
+
+
+    <!-- ================= SECCION :PODCASTERS ================= -->
+    <podcasters>
+        <podcaster id="16">
+            <nombre>Tech Podcast</nombre>
+            <imagen>img/tech.jpg</imagen>
+            <genero>Tecnología</genero>
+            <descripcion>Podcast sobre tecnología e innovación</descripcion>
+            <tipo>PODCASTER</tipo>
+            <podcasts>
+                <podcast id="42">
+                    <titulo>English Tech Talk</titulo>
+                    <duracion>1800</duracion>
+                    <imagen>img/tech/englishTech.jpg</imagen>
+                      <audio>audios/podcasts/frensh.mp3</audio>
+                    <colaboradores>Invitado: Sam Altman</colaboradores>
+                    <reproducciones>890000</reproducciones>
+                </podcast>
+
+                <podcast id="43">
+                    <titulo>French Tech Podcast</titulo>
+                    <duracion>2100</duracion>
+                    <imagen>img/tech/frenshTech.jpg</imagen>
+                    <audio>audios/podcasts/frensh.mp3</audio>
+                    <colaboradores>Invitado: Hacker Ético</colaboradores>
+                    <reproducciones>650000</reproducciones>
+                </podcast>
+
+            </podcasts>
+        </podcaster>
+        <podcaster id="17">
+            <nombre>Comedia Sin Filtro</nombre>
+            <imagen>img/comedia.jpg</imagen>
+            <genero>Comedia</genero>
+            <descripcion>Podcast de humor sin censura</descripcion>
+            <tipo>PODCASTER</tipo>
+            <podcasts>
+                <podcast id="46">
+                    <titulo>Monólogo Comedy</titulo>
+                    <duracion>1500</duracion>
+                    <imagen>img/comedia/monologo.jpg</imagen>
+                    <audio>audios/podcasts/comedia.mp3</audio>
+                    <colaboradores>Invitado: Cómico</colaboradores>
+                    <reproducciones>1250000</reproducciones>
+                </podcast>
+
+                <podcast id="47">
+                    <titulo>Nadie Sabe Nada</titulo>
+                    <duracion>1800</duracion>
+                    <imagen>img/comedia/nadieSabeNada.jpg</imagen>
+                    <audio>audios/podcasts/comedia1.mp3</audio>
+                    <colaboradores>Invitado: Humorista</colaboradores>
+                    <reproducciones>1180000</reproducciones>
+                </podcast>
+            </podcasts>
+        </podcaster>
+        <podcaster id="18">
+            <nombre>Historia Viva</nombre>
+            <imagen>img/historia.jpg</imagen>
+            <genero>Historia</genero>
+            <descripcion>Podcast de historia y cultura</descripcion>
+            <tipo>PODCASTER</tipo>
+            <podcasts>
+                <podcast id="49">
+                    <titulo>Curiosidad Historia</titulo>
+                    <duracion>2400</duracion>
+                    <imagen>img/historia/curiosidadHistoria.png</imagen>
+                    <audio>audios/podcasts/NADIE SABE NADA 13x24 ｜ Onomatopeyafunk - Nadie Sabe Nada.mp3</audio>
+                    <colaboradores>Colaborador: Historiador</colaboradores>
+                    <reproducciones>820000</reproducciones>
+                </podcast>
+
+                <podcast id="50">
+                    <titulo>Historia Principal</titulo>
+                    <duracion>2100</duracion>
+                    <imagen>img/historia/principalHistoria.png</imagen>
+                    <colaboradores>Colaborador: Arqueólogo</colaboradores>
+                    <reproducciones>760000</reproducciones>
+                </podcast>
+            </podcasts>
+        </podcaster>
+        <podcaster id="19">
+            <nombre>Cinephiles</nombre>
+            <imagen>img/cine.jpg</imagen>
+            <genero>Cine</genero>
+            <descripcion>Podcast sobre cine y series</descripcion>
+            <tipo>PODCASTER</tipo>
+            <podcasts>
+                <podcast id="53">
+                    <titulo>Cinema Movie</titulo>
+                    <duracion>2700</duracion>
+                    <imagen>img/cinema/cinemaMovie.jpg</imagen>
+                    <audio>audios/podcasts/65 Curiosidades del MUNDO que debes conocer 🌎 - YetiViral.mp3</audio>
+                    <colaboradores>Invitado: Director</colaboradores>
+                    <reproducciones>950000</reproducciones>
+                </podcast>
+
+                <podcast id="54">
+                    <titulo>Cinema Talk</titulo>
+                    <duracion>3000</duracion>
+                    <imagen>img/cinema/cinemaTalk.png</imagen>
+                    <audio>audios/podcasts/65 Curiosidades del MUNDO que debes conocer 🌎 - YetiViral.mp3</audio>
+                    <colaboradores>Invitado: Actor</colaboradores>
+                    <reproducciones>1420000</reproducciones>
+                </podcast>
+
+            </podcasts>
+        </podcaster>
+        <podcaster id="20">
+            <nombre>Deportes Extremos</nombre>
+            <imagen>img/deportes.jpg</imagen>
+            <genero>Deportes</genero>
+            <descripcion>Podcast sobre deportes y competiciones</descripcion>
+            <tipo>PODCASTER</tipo>
+            <podcasts>
+                <podcast id="57">
+                    <titulo>Basketball Podcast</titulo>
+                    <duracion>1800</duracion>
+                    <imagen>img/sport/basketball.png</imagen>
+                    <colaboradores>Invitado: NBA Player</colaboradores>
+                    <reproducciones>2150000</reproducciones>
+                </podcast>
+
+                <podcast id="58">
+                    <titulo>Football Podcast</titulo>
+                    <duracion>1900</duracion>
+                    <imagen>img/sport/fatball.png</imagen>
+                    <colaboradores>Invitado: Football Player</colaboradores>
+                    <reproducciones>1890000</reproducciones>
+                </podcast>
+
+            </podcasts>
+        </podcaster>
+
+    </podcasters>
+
+</plataforma_musica>

@@ -1,0 +1,42 @@
+PLAYLIST
+-------------------
+Titulo: mi canciones
+Fecha: 2026-05-18
+
+CANCION
+-------------------
+Id: 61
+Titulo: Jaio Musika Hil
+Artista: Berri Txarrak
+Reproducciones: 5
+Duracion: 3:50
+
+CANCION
+-------------------
+Id: 64
+Titulo: Session 52
+Artista: Bizarrap
+Reproducciones: 13
+Duracion: 3:20
+
+CANCION
+-------------------
+Id: 67
+Titulo: Physical
+Artista: Dua Lipa
+Reproducciones: 1
+Duracion: 3:13
+
+PLAYLIST
+-------------------
+Titulo: mi podcasts
+Fecha: 2026-05-18
+PODCAST
+-------------------
+Id: 42
+Titulo: Tech - ChatGPT y futuro IA
+Podcaster: Tech Podcast
+Descripcion: Invitado: Sam Altman
+Reproducciones: 3
+Duracion: 30:00
+

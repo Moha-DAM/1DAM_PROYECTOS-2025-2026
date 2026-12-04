@@ -1,0 +1,15 @@
+Estadistica: Top Podcasts Escuchados   |   Fecha: 2026-05-18
++----------+--------------------+-----------------------------+----------------+
+| Posicion | Podcaster          | Podcast                     | Reproducciones |
++----------+--------------------+-----------------------------+----------------+
+| 1        | Cinephiles         | Cine - Dune 2               | 42             |
+| 2        | Comedia Sin Filtro | Comedia - Episodio 11       | 42             |
+| 3        | Historia Viva      | Historia - Roma Imperial    | 41             |
+| 4        | Deportes Extremos  | Deportes - Tenis: Wimbledon | 40             |
+| 5        | Tech Podcast       | Tech - Blockchain y NFTs    | 39             |
+| 6        | Comedia Sin Filtro | Comedia - Episodio 10       | 38             |
+| 7        | Historia Viva      | Historia - Antiguo Egipto   | 38             |
+| 8        | Tech Podcast       | Tech - ChatGPT y futuro IA  | 38             |
+| 9        | Cinephiles         | Cine - Barbie               | 37             |
+| 10       | Deportes Extremos  | Deportes - Baloncesto NBA   | 37             |
++----------+--------------------+-----------------------------+----------------+

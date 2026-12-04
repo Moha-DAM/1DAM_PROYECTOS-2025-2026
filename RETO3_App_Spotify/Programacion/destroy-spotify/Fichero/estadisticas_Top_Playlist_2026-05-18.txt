@@ -1,0 +1,38 @@
+Estadistica: Top Playlist   |   Fecha: 2026-05-18
++----------+---------+-------------------------+--------------+
+| Posicion | Usuario | Playlist                | Nr canciones |
++----------+---------+-------------------------+--------------+
+| 1        | Jon     | Rock Nacional           | 3            |
+| 2        | Ane     | Mujeres en la Música    | 2            |
+| 3        | Oier    | Top Favoritas           | 2            |
+| 4        | Jon     | Mis Preferidas          | 2            |
+| 5        | Unai    | Pop Romántico           | 2            |
+| 6        | Koldo   | mi canciones            | 1            |
+| 7        | Maider  | Pop Español             | 1            |
+| 8        | Koldo   | mi podcasts             | 0            |
+| 9        | Oier    | Urbano Mix              | 0            |
+| 10       | Oier    | Para Entrenar           | 0            |
+| 11       | Oier    | Chill Out               | 0            |
+| 12       | Oier    | Canciones Favoritas     | 0            |
+| 13       | Oier    | Lo Nuevo 2024           | 0            |
+| 14       | Oier    | Clásicos                | 0            |
+| 15       | Ane     | Flamenco Pop            | 0            |
+| 16       | Ane     | Canciones para llorar   | 0            |
+| 17       | Ane     | Happy Morning           | 0            |
+| 18       | Ane     | Road Trip               | 0            |
+| 19       | Mikel   | Trap Latino             | 0            |
+| 20       | Mikel   | Rock Clásico            | 0            |
+| 21       | Mikel   | Canciones Mikel         | 0            |
+| 22       | Nerea   | Pop Español             | 0            |
+| 23       | Iker    | International Hits      | 0            |
+| 24       | Iker    | Alternative Indie       | 0            |
+| 25       | Maider  | Euskal Rock             | 0            |
+| 26       | Maider  | Latino Hits             | 0            |
+| 27       | Ander   | Rock Internacional      | 0            |
+| 28       | Ander   | Trap                    | 0            |
+| 29       | Leire   | Favoritas               | 0            |
+| 30       | Unai    | Reggaeton Vieja Escuela | 0            |
+| 31       | Unai    | Estudiando              | 0            |
+| 32       | Oier    | Rock Vasco              | 0            |
+| 33       | Nerea   | Euskal Herria           | 0            |
++----------+---------+-------------------------+--------------+

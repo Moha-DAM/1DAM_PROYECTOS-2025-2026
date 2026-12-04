@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- ================= cancion ================= -->
+    <xs:complexType name="cancionType">
+        <xs:sequence>
+            <xs:element name="titulo" type="xs:string"/>
+            <xs:element name="duracion" type="xs:positiveInteger"/>
+            <xs:element name="imagen" type="xs:string"/>
+            <xs:element name="audio" type="xs:string" minOccurs="0"/>
+            <xs:element name="reproducciones" type="xs:positiveInteger"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+
+    <!-- ================= album ================= -->
+    <xs:complexType name="albumType">
+        <xs:sequence>
+            <xs:element name="titulo" type="xs:string"/>
+            <xs:element name="genero" type="xs:string"/>
+            <xs:element name="descripcion" type="xs:string"/>
+            <xs:element name="anio_publicacion" type="xs:gYear"/>
+            <xs:element name="imagen_portada" type="xs:string"/>
+            <xs:element name="canciones">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="cancion" type="cancionType" maxOccurs="unbounded"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+
+    <!-- ================= artista ================= -->
+    <xs:complexType name="artistaType">
+        <xs:sequence>
+            <xs:element name="nombre" type="xs:string"/>
+            <xs:element name="imagen" type="xs:string"/>
+            <xs:element name="genero" type="xs:string"/>
+            <xs:element name="descripcion" type="xs:string"/>
+            <xs:element name="tipo" type="xs:string" fixed="MUSICO"/>
+            <xs:element name="tipo_musico">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                        <xs:enumeration value="SOLISTA"/>
+                        <xs:enumeration value="GRUPO"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:element>
+            <xs:element name="albumes">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="album" type="albumType" maxOccurs="unbounded"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+
+    <!-- ================= podcast  ================= -->
+    <xs:complexType name="podcastType">
+        <xs:sequence>
+            <xs:element name="titulo" type="xs:string"/>
+            <xs:element name="duracion" type="xs:positiveInteger"/>
+            <xs:element name="imagen" type="xs:string"/>
+            <xs:element name="audio" type="xs:string" minOccurs="0"/>
+            <xs:element name="colaboradores" type="xs:string"/>
+            <xs:element name="reproducciones" type="xs:positiveInteger"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+
+    <!-- ================= podcasters ================= -->
+    <xs:complexType name="podcasterType">
+        <xs:sequence>
+            <xs:element name="nombre" type="xs:string"/>
+            <xs:element name="imagen" type="xs:string"/>
+            <xs:element name="genero" type="xs:string"/>
+            <xs:element name="descripcion" type="xs:string"/>
+            <xs:element name="tipo" type="xs:string" fixed="PODCASTER"/>
+            <xs:element name="podcasts">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="podcast" type="podcastType" maxOccurs="unbounded"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+
+    <!-- ================= elemento raiz ================= -->
+    <xs:element name="plataforma_musica">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="artistas">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="artista" type="artistaType" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="podcasters">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="podcaster" type="podcasterType" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
